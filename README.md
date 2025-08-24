@@ -2,7 +2,7 @@
 
 Here are some interesting things about me: 
 
-I'm currently working on a variety of technical and/or creative projects. 
+I'm currently working on a variety of technical and creative projects. 
 
 I'm currently learning full stack development.
 
